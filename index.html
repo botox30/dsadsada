@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Song Wars</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <div class="scanlines"></div>
+      <header class="topbar">
+        <label class="theme-picker">
+          THEME
+          <select id="themeSelect">
+            <option value="black-red">BLACK / RED</option>
+            <option value="white-pink">WHITE / PINK</option>
+            <option value="white-green">WHITE / GREEN</option>
+            <option value="custom">CUSTOM</option>
+          </select>
+        </label>
+        <div class="custom-theme hidden" id="customTheme">
+          <label>
+            BG
+            <input id="customBg" type="color" value="#050101" />
+          </label>
+          <label>
+            MAIN
+            <input id="customMain" type="color" value="#ff3b30" />
+          </label>
+          <label>
+            TEXT
+            <input id="customText" type="color" value="#fff8ef" />
+          </label>
+        </div>
+        <label class="overlay-toggle">
+          <input id="gridOverlay" type="checkbox" checked />
+          GRID
+        </label>
+        <button class="pixel-btn ghost" id="loginBtn">LOG IN</button>
+        <button class="sound-btn" aria-label="Dzwiek">SND</button>
+      </header>
+
+      <main id="app" class="screen"></main>
+
+      <footer class="footer">
+        <nav>
+          <a href="#">DISCORD</a>
+          <a href="#">DONATE</a>
+          <a href="#">INFO</a>
+          <a href="#">LEGAL</a>
+        </nav>
+        <div class="status">
+          ACTIVE PLAYERS: <span id="activePlayers">51</span>
+          <span class="led green"></span>
+          V 1.0.0
+          <span class="led red"></span>
+        </div>
+      </footer>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
